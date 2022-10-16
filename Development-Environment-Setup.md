@@ -6,6 +6,6 @@ At the time of writing, after downloading the latest release, you can install is
 * cd <swig_directory>`
 * `./configure`
 * `make`
-* `make install`
+* `sudo make install`
 
 If the configure step complains that you need the PCRE library, then you can install it on ubuntu with `sudo apt-get install libpcre3 libpcre3-dev`.
