@@ -7,4 +7,4 @@ The process for releasing a new version of the library is as follows.
 5. In GitHub, on the main page click 'create new release' and fill in the details:
   - create a new tag named `vX.Y.Z`
   - release name `Version X.Y.Z`
-6. Creating the new release will trigger a Github action which builds a new Python wheel. Download the artifact and upload it using twine. We will automate this step in the near future.
+6. Creating the new release will trigger a GitHub action which builds and uploads the package to PyPI. Make sure this completes successfully (will take around 30mins).
