@@ -27,5 +27,6 @@ python setup.py build_ext --inplace
 To run the automated tests:
 
 ```
+cd test
 pytest
 ```
