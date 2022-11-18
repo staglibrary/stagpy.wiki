@@ -1,7 +1,7 @@
 ## Installing SWIG
 In order to develop on this project, you will need to install [swig](https://swig.org/).
 
-At the time of writing, after downloading the latest release, you can install is with
+At the time of writing, after downloading the latest release, you can install it with
 * `tar xzvf <swig_tarball>`
 * cd <swig_directory>`
 * `./configure`
