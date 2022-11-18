@@ -21,3 +21,11 @@ In order to compile the C++ code and install the python module locally for testi
 ```
 python setup.py build_ext --inplace
 ```
+
+## Running the automated tests
+
+To run the automated tests:
+
+```
+pytest
+```
