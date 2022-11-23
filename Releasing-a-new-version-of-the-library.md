@@ -8,3 +8,4 @@ The process for releasing a new version of the library is as follows.
   - create a new tag named `vX.Y.Z`
   - release name `Version X.Y.Z`
 6. Creating the new release will trigger a GitHub action which builds and uploads the package to PyPI. Make sure this completes successfully (will take around 30mins).
+7. Create a new branch named `docs-X.Y.Z` from the main branch.
