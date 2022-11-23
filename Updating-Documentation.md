@@ -1,0 +1,1 @@
+To update the documentation for a given release, make the changes in the relevant `docs-X.Y.Z` branch, and push your changes. Github Actions will automatically publish the changes to the website.
