@@ -2,6 +2,7 @@ The process for releasing a new version of the library is as follows.
 
 1. Create a new branch named `release-X.Y.Z`
 2. Update the `VERSION` string in `setup.py`
+3. Update the `release` string in `docs/conf.py`
 3. Commit the changes and push the branch to GitHub
 4. Merge the release branch into the main one
 5. In GitHub, on the main page click 'create new release' and fill in the details:
