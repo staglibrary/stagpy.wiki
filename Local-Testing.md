@@ -5,7 +5,7 @@ This document describes the process of testing changes to the `stagpy` module lo
 If you make any changes to the SWIG code used to generate the wrapper, you will need to regenerate the code with
 
 ```
-swig -c++ python -verbose stag_internal-i
+swig -c++ -python -verbose stag_internal.i
 ```
 
 from the `stag` directory. This will update the files
