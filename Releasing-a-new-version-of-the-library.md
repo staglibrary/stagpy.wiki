@@ -2,7 +2,6 @@ The process for releasing a new version of the library is as follows.
 
 1. Create a new branch named `release-X.Y.Z`
 2. Update the `VERSION` string in `setup.py`
-3. Update the `release` string in `docs/conf.py`
 3. Commit the changes and push the branch to GitHub
 4. Merge the release branch into the main one
 5. In GitHub, on the main page click 'create new release' and fill in the details:
@@ -10,3 +9,6 @@ The process for releasing a new version of the library is as follows.
   - release name `Version X.Y.Z`
 6. Creating the new release will trigger a GitHub action which builds and uploads the package to PyPI. Make sure this completes successfully (will take around 30mins).
 7. Create a new branch named `docs-X.Y.Z` from the main branch.
+8. If this release required any tweaking to the STAG C++ code, make sure that any changes are made and checked-in to the main branch of STAG C++.
+
+Take a break to reward yourself :)
