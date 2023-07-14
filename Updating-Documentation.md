@@ -25,7 +25,7 @@ The automatically generated documentation comes from a variety of sources:
 - markdown files in the `docs` directory (e.g. `getting-started.md`)
 - documentation comments in source files (e.g. `graph.py`)
 - doxygen configuration files including `Doxyfile` and `DoxygenLayout.xml`
-- static files configured in `Doxyfilen` (e.g. the CSS files in `docs/doxygen-awesome-css`)
+- static files configured in `Doxyfile` (e.g. the CSS files in `docs/doxygen-awesome-css`)
 
 After making a change to the source, you can rebuild the documentation locally to see the effect it has on the generated documentation.
 
@@ -36,3 +36,8 @@ When we publish a new STAG release, we create a docs-X.Y.Z branch on the STAG gi
 To publish updated documentation, push to the latest `docs-X.Y.Z` branch, and Github Actions will automatically deploy the docs to the website.
 
 Make sure to merge the docs branch into `main` in order to update future releases with the docs changes.
+
+## Troubleshooting
+If the doxygen-generated docs seem incomplete and there is an error in the doxygen output saying '.py_filter: not found', then check the following:
+* the `py_filter` file is executable (on unix run `chmod +x py_filter`)
+* the `py_filter` file has the correct line endings (on unix run `dox2unix py_filter`)
