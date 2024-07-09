@@ -5,7 +5,7 @@ The [library documentation](https://staglibrary.io/docs/python/index.html) is au
 ## Installing doxygen
 
 In order to build the documentation, you will need to install doxygen from [here](https://www.doxygen.nl/download.html).
-The documentation is tested with doxygen 1.9.6, and it is known that it does not work with version 1.8.
+The documentation is tested with doxygen 1.9.6, and it is known that it does not work with version 1.8 or 1.11.
 
 ## Building the documentation locally
 
