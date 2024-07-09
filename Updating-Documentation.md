@@ -7,6 +7,15 @@ The [library documentation](https://staglibrary.io/docs/python/index.html) is au
 In order to build the documentation, you will need to install doxygen from [here](https://www.doxygen.nl/download.html).
 The documentation is tested with doxygen 1.9.6, and it is known that it does not work with version 1.8 or 1.11.
 
+On linux, the following code should install the correct version.
+
+```bash
+  wget https://www.doxygen.nl/files/doxygen-1.9.6.linux.bin.tar.gz
+  tar xzvf doxygen-1.9.6.linux.bin.tar.gz
+  sudo cp doxygen-1.9.6/bin/doxygen /usr/bin/doxygen
+  sudo chmod +x /usr/bin/doxygen
+```
+
 ## Building the documentation locally
 
 To build and view the documentation locally, in the docs directory of the stagpy repository, run
