@@ -40,4 +40,4 @@ Make sure to merge the docs branch into `main` in order to update future release
 ## Troubleshooting
 If the doxygen-generated docs seem incomplete and there is an error in the doxygen output saying '.py_filter: not found', then check the following:
 * the `py_filter` file is executable (on unix run `chmod +x py_filter`)
-* the `py_filter` file has the correct line endings (on unix run `dox2unix py_filter`)
+* the `py_filter` file has the correct line endings (on unix run `dos2unix py_filter`)
